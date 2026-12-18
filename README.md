@@ -43,7 +43,7 @@ Deux archives regroupent les skills :
 - toutes les skills : https://github.com/WeAreCasus/casus-plugin/releases/latest/download/casus-skills.zip
 - sans `reponse-proposition-rectification` : https://github.com/WeAreCasus/casus-plugin/releases/latest/download/casus-skills-starter.zip
 
-Les skills appellent les outils du connecteur MCP Casus : installez-le d'abord (voir Prérequis). Les archives sont construites à chaque tag `v*` par `.github/workflows/release.yml` ; le tag doit être la version de `.claude-plugin/plugin.json`. Pour les construire sur votre poste : `.github/scripts/build-archives.sh dist`.
+Les skills appellent les outils du connecteur MCP Casus : installez-le d'abord (voir Prérequis). Les archives sont publiées à chaque version du plugin.
 
 ## Données
 
