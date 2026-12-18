@@ -31,7 +31,7 @@ jobs:
         run: |
           set -euo pipefail
           PRO_ONLY="reponse-proposition-rectification"
-          out="$PWD/dist"
+          out="${{ github.workspace }}/dist"
           mkdir -p "$out"
           cd skills
           for skill in */; do
